@@ -1,15 +1,14 @@
 {
   "mappings": [
-    "/content/we-healthcare/language-masters/en:/",
-    "/content/we-healthcare/language-masters/en/:/en/",
-    "/content/we-healthcare/configuration:/.helix/config.json",
-    "/content/we-healthcare/metadata:/metadata.json",
-    "/content/we-healthcare/redirects:/redirects.json",
-    "/content/we-healthcare/graphql:/graphql.json",
-    "/content/we-healthcare/placeholders:/placeholders.json"
+    "/content/praffuls/binji-20261203-111547/language-masters/en:/",
+    "/content/praffuls/binji-20261203-111547/language-masters/en/:/en/",
+    "/content/praffuls/binji-20261203-111547/configuration:/.helix/config.json",
+    "/content/praffuls/binji-20261203-111547/metadata:/metadata.json",
+    "/content/praffuls/binji-20261203-111547/redirects:/redirects.json",
+    "/content/praffuls/binji-20261203-111547/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/we-healthcare/",
-    "/content/dam/we-healthcare/"
+    "/content/praffuls/binji-20261203-111547/",
+    "/content/dam/praffuls/binji-20261203-111547/"
   ]
 }
